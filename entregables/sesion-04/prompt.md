@@ -43,9 +43,9 @@ Extrae todas las user stories del MVP de FlowSync a partir del PRD adjunto. Apli
 **para** [beneficio o resultado esperado].
 
 **Criterios de aceptación**
-- **Dado** [contexto o precondición],
-  **cuando** [acción del usuario o del sistema],
-  **entonces** [resultado observable y verificable].
+- **Given** [contexto o precondición],
+  **When** [acción del usuario o del sistema],
+  **Then** [resultado observable y verificable].
 ```
 
 Cada story debe incluir entre **3 y 5 criterios de aceptación**. Los criterios deben ser verificables y específicos de FlowSync: evita criterios genéricos como "el sistema responde correctamente" o "el usuario ve un mensaje".
@@ -86,15 +86,15 @@ A continuación se muestran dos stories ya escritas para que calibres el nivel d
 **para** tener acceso a mi espacio personal de tareas en FlowSync.
 
 **Criterios de aceptación**
-- **Dado** que accedo a la pantalla de registro,
-  **cuando** introduzco un email válido y una contraseña de al menos 8 caracteres y confirmo el registro,
-  **entonces** se crea mi cuenta y soy redirigido a la pantalla de bienvenida.
-- **Dado** que intento registrarme,
-  **cuando** introduzco una contraseña de menos de 8 caracteres,
-  **entonces** el formulario muestra un mensaje de error indicando el requisito mínimo de longitud y no crea la cuenta.
-- **Dado** que intento registrarme,
-  **cuando** el email que introduzco ya existe en el sistema,
-  **entonces** el sistema lo indica con un mensaje claro y me ofrece un enlace para ir al inicio de sesión.
+- **Given** que accedo a la pantalla de registro,
+  **When** introduzco un email válido y una contraseña de al menos 8 caracteres y confirmo el registro,
+  **Then** se crea mi cuenta y soy redirigido a la pantalla de bienvenida.
+- **Given** que intento registrarme,
+  **When** introduzco una contraseña de menos de 8 caracteres,
+  **Then** el formulario muestra un mensaje de error indicando el requisito mínimo de longitud y no crea la cuenta.
+- **Given** que intento registrarme,
+  **When** el email que introduzco ya existe en el sistema,
+  **Then** el sistema lo indica con un mensaje claro y me ofrece un enlace para ir al inicio de sesión.
 
 ---
 
@@ -103,12 +103,12 @@ A continuación se muestran dos stories ya escritas para que calibres el nivel d
 **para** entender el valor del producto antes de empezar a usarlo.
 
 **Criterios de aceptación**
-- **Dado** que completo el registro exitosamente,
-  **cuando** el sistema me redirige,
-  **entonces** veo una pantalla de bienvenida con una frase que describe la propuesta de valor de FlowSync y un botón o llamada a la acción para crear mi primera tarea.
-- **Dado** que estoy en la pantalla de bienvenida,
-  **cuando** hago clic en la llamada a la acción,
-  **entonces** accedo directamente al formulario de creación de tarea.
+- **Given** que completo el registro exitosamente,
+  **When** el sistema me redirige,
+  **Then** veo una pantalla de bienvenida con una frase que describe la propuesta de valor de FlowSync y un botón o llamada a la acción para crear mi primera tarea.
+- **Given** que estoy en la pantalla de bienvenida,
+  **cuWhenando** hago clic en la llamada a la acción,
+  **Then** accedo directamente al formulario de creación de tarea.
 
 ---
 
@@ -117,9 +117,3 @@ A continuación se muestran dos stories ya escritas para que calibres el nivel d
 Cuando una story o un criterio de aceptación se base en una inferencia razonable —es decir, en algo que **no está literal en el PRD** pero que es coherente con el contexto del producto— añade la etiqueta **(asumido)** al final de esa línea o al final del criterio correspondiente. No uses la etiqueta si la información está explícitamente en el documento.
 
 ---
-
-## Entrada
-
-A continuación se incluye el PRD completo de FlowSync. Úsalo como única fuente de verdad.
-
-[PEGA AQUÍ EL CONTENIDO COMPLETO DE docs/PRD.md]
